@@ -6,16 +6,22 @@
   "short_desc": "Extracts downloads for Sonarr and Radarr, with a web UI, and cleans up after import",
   "author": "Unpackerr",
   "port": 5656,
-  "categories": ["media", "automation"],
+  "categories": [
+    "media",
+    "automation"
+  ],
   "description": "Unpackerr watches the Sonarr and Radarr download queues and extracts RAR, ZIP and other archives when downloads complete, with a web UI for the queue, history and settings.",
-  "tipi_version": 6,
-  "version": "1.0.1",
+  "tipi_version": 7,
+  "version": "1.1.0",
   "source": "https://github.com/Unpackerr/unpackerr",
   "website": "https://unpackerr.zip",
   "exposable": false,
-  "supported_architectures": ["arm64", "amd64"],
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
   "created_at": 1735325400000,
-  "updated_at": 1794828471822,
+  "updated_at": 1796854048710,
   "dynamic_config": true,
   "form_fields": [
     {
