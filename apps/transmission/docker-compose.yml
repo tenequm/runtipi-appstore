@@ -21,7 +21,7 @@ services:
       internal_port: 9091
       is_main: true
   transmission:
-    image: lscr.io/linuxserver/transmission:4.1.4-r0-ls373
+    image: lscr.io/linuxserver/transmission:4.1.5-r0-ls376
     volumes:
       - ${APP_DATA_DIR}/data/config:/config
       - ${ROOT_FOLDER_HOST}/media/torrents:/media/torrents

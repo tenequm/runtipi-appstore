@@ -11,8 +11,8 @@
     "automation"
   ],
   "description": "Unpackerr watches the Sonarr and Radarr download queues and extracts RAR, ZIP and other archives when downloads complete, with a web UI for the queue, history and settings.",
-  "tipi_version": 7,
-  "version": "1.1.0",
+  "tipi_version": 8,
+  "version": "1.1.1",
   "source": "https://github.com/Unpackerr/unpackerr",
   "website": "https://unpackerr.zip",
   "exposable": false,
@@ -21,7 +21,7 @@
     "amd64"
   ],
   "created_at": 1735325400000,
-  "updated_at": 1796854048710,
+  "updated_at": 1797849751540,
   "dynamic_config": true,
   "form_fields": [
     {

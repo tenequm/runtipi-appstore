@@ -1,6 +1,6 @@
 services:
   unpackerr:
-    image: ghcr.io/unpackerr/unpackerr:v1.1.0
+    image: ghcr.io/unpackerr/unpackerr:v1.1.1
     # The golift image runs as root by default and ignores PUID/PGID; 1000:1000 owns
     # app-data and the media tree.
     user: "1000:1000"
