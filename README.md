@@ -26,6 +26,7 @@ A custom Runtipi app store with curated self-hosted applications from [awesome-s
 | [ConvertX](apps/convertx) | Self-hosted online file converter supporting 1000+ formats | `utilities` `data` |
 | [Transmission](apps/transmission) | BitTorrent client routed through a self-hosted WireGuard VPN gateway with kill-switch and port forwarding | `media` `utilities` |
 | [Unpackerr](apps/unpackerr) | Extracts downloads for Radarr, Sonarr, Lidarr, Readarr and cleans up after import | `media` `automation` |
+| [Versity S3 Gateway](apps/versitygw) | S3-compatible object storage on a plain local directory, with users and a web UI | `data` `utilities` |
 | [Whoami](apps/whoami) | Tiny Go server that prints OS information and HTTP request to output | `utilities` |
 
 ## 🤝 Contributing

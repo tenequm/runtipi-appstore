@@ -1,0 +1,33 @@
+services:
+  versitygw:
+    image: ghcr.io/versity/versitygw:v1.12.0
+    environment:
+      - ROOT_ACCESS_KEY=${VERSITYGW_ROOT_ACCESS_KEY}
+      - ROOT_SECRET_KEY=${VERSITYGW_ROOT_SECRET_KEY}
+      - VGW_BACKEND=posix
+      - VGW_BACKEND_ARG=/data
+      - VGW_IAM_DIR=/iam
+      - VGW_FSYNC=true
+      # Not a valid bucket name, so it hides no bucket.
+      - VGW_HEALTH=/_/health
+      # The web UI shares the S3 port, so the browser makes no cross-origin calls.
+      - VGW_WEBUI_S3_PREFIX=/ui
+      - VGW_WEBUI_GATEWAYS=${VERSITYGW_PUBLIC_URL}
+      - VGW_WEBUI_ADMIN_GATEWAYS=${VERSITYGW_PUBLIC_URL}
+      - VGW_CORS_ALLOW_ORIGIN=${VERSITYGW_PUBLIC_URL}
+      - VGW_QUIET=true
+      - TZ=${TZ}
+    volumes:
+      - ${APP_DATA_DIR}/data/s3:/data
+      - ${APP_DATA_DIR}/data/iam:/iam
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:7070/_/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    x-runtipi:
+      internal_port: 7070
+      is_main: true
+x-runtipi:
+  schema_version: 2

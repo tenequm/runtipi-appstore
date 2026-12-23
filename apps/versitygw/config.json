@@ -1,0 +1,53 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "Versity S3 Gateway",
+  "id": "versitygw",
+  "available": true,
+  "short_desc": "S3-compatible object storage on a plain local directory, with users, bucket policies and a web UI.",
+  "author": "Versity Software",
+  "port": 7070,
+  "categories": [
+    "data",
+    "utilities"
+  ],
+  "description": "Versity S3 Gateway (versitygw) serves the S3 API from an ordinary directory: each bucket is a folder and each object a file. It supports conditional writes, multipart uploads, bucket policies and per-user credentials. The web UI for buckets and users is served on the same address under /ui. Set Public URL to the exact address clients and browsers use.",
+  "tipi_version": 1,
+  "version": "1.12.0",
+  "min_tipi_version": "4.5.0",
+  "source": "https://github.com/versity/versitygw",
+  "website": "https://www.versity.com/products/versitygw/",
+  "exposable": true,
+  "dynamic_config": true,
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1797849751493,
+  "updated_at": 1797849751493,
+  "form_fields": [
+    {
+      "type": "text",
+      "label": "Root access key ID",
+      "placeholder": "root",
+      "hint": "The administrator account. Create a separate user for each application.",
+      "required": true,
+      "env_variable": "VERSITYGW_ROOT_ACCESS_KEY"
+    },
+    {
+      "type": "password",
+      "label": "Root secret access key",
+      "min": 16,
+      "hint": "Letters and digits only. Changing it here takes effect on the next start.",
+      "required": true,
+      "env_variable": "VERSITYGW_ROOT_SECRET_KEY"
+    },
+    {
+      "type": "url",
+      "label": "Public URL",
+      "placeholder": "https://s3.example.com",
+      "hint": "The address clients and browsers use, without a trailing slash. The web UI is at <Public URL>/ui.",
+      "required": true,
+      "env_variable": "VERSITYGW_PUBLIC_URL"
+    }
+  ]
+}
